@@ -90,6 +90,8 @@ Used in Live Copywriting Rewrite Days:
 
 ## How to Search This Corpus
 
+For a first software app, start with the [course index](courses/README.md). Choose the matching lesson and cite the chapter time. Treat practice prompts as examples.
+
 **For frameworks and structured teaching:**
 → `frameworks/jeremiah-frameworks-extracted.md`
 
