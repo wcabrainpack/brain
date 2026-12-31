@@ -229,6 +229,7 @@ Structured courses + 5-day intensives on building a coaching business.
 
 | What you need | Go to |
 |--------------|-------|
+| Plan, test and launch a first app with AI agents | [Software course index](courses/README.md) |
 | Any framework (PAIN, E5, $5 Webinar, etc.) | `frameworks/jeremiah-frameworks-extracted.md` |
 | Sales letter / landing page copy | `sales-copywriting/` |
 | Email marketing | `email-copywriting/writing-7-figure-emails.md` |

@@ -57,6 +57,7 @@ Auto-installs to `~/.claude/skills/` and `~/.openclaw/skills/`.
 
 | Folder | Content |
 |--------|---------|
+| [Build Your First Software App with AI Agents](courses/README.md) | StillMail case study, ten lesson guides and an eight-step action plan |
 | `wca-training/` | WCA live training calls (2021–2026) |
 | `thinkific-courses/` | Complete course curriculum library |
 | `youtube-transcripts/` | YouTube video transcripts |

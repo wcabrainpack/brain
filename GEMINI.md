@@ -36,6 +36,7 @@ done
 
 | Folder | Contents | When to Use |
 |--------|----------|-------------|
+| [Software course](courses/README.md) | StillMail and ten practice guides | Planning, testing and launching an app with AI agents |
 | `frameworks/` | Pre-extracted frameworks, structured | **Always start here** |
 | `wca-training/` | 150+ live coaching calls 2022–2026 | Real-world coaching examples, Q&A style |
 | `sales-copywriting/` | Sales letter courses + live rewrites | Writing/critiquing sales copy |
