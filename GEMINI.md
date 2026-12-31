@@ -36,6 +36,8 @@ done
 
 | Folder | Contents | When to Use |
 |--------|----------|-------------|
+| [Start Here and Blueprint](courses/start-here/README.md) | Welcome, offer and launch lessons | Getting started with a business offer |
+| [Agent Operating System](courses/operating-system/README.md) | Eight lessons and [weekly coaching notes](coaching/2026/README.md) | Setting up and managing agents |
 | [Software course](courses/README.md) | StillMail and ten practice guides | Planning, testing and launching an app with AI agents |
 | `frameworks/` | Pre-extracted frameworks, structured | **Always start here** |
 | `wca-training/` | 150+ live coaching calls 2022–2026 | Real-world coaching examples, Q&A style |

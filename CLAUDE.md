@@ -130,6 +130,8 @@ When writing AS Jeremiah or in his style:
 
 | Task | Primary Folder | Key Files |
 |------|---------------|-----------|
+| Get started or build an offer | [Start Here](courses/start-here/README.md) | [Blueprint](courses/blueprint/README.md) |
+| Direct AI agents or find a coaching topic | [AI Agent Operating System](courses/operating-system/README.md) | [Weekly coaching notes](coaching/2026/README.md) |
 | Build and test an app with AI agents | [Software course](courses/README.md) | [Action plan](courses/software-app/lesson-00.md#action-plan) |
 | Write/critique sales copy | `sales-copywriting/`, `sell-more-programs/` | `2024-12-01_Sales Letter*`, `*Copywriting Re-Write Day*` |
 | Webinar outline | `webinars/` | `2025-01-04_7 Figure Webinars - Lesson 1.txt` |

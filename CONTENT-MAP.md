@@ -229,6 +229,8 @@ Structured courses + 5-day intensives on building a coaching business.
 
 | What you need | Go to |
 |--------------|-------|
+| Get started, build an offer or set up an agent | [Start Here, Blueprint and Agent Operating System](courses/README.md) |
+| Find a 2026 coaching topic by date | [Weekly coaching notes](coaching/2026/README.md) |
 | Plan, test and launch a first app with AI agents | [Software course index](courses/README.md) |
 | Any framework (PAIN, E5, $5 Webinar, etc.) | `frameworks/jeremiah-frameworks-extracted.md` |
 | Sales letter / landing page copy | `sales-copywriting/` |

@@ -1,5 +1,21 @@
 # Brain Pack course index
 
+## [AI Business Builders · Start Here](start-here/README.md)
+
+Begin with the welcome lesson. Continue through Blueprint, then CEO Mindset Mastery.
+
+## [Your AI Agent Operating System Made Easy](operating-system/README.md)
+
+Eight lessons, including the November 30 Grokbot landing page update.
+
+## [Blueprint To Build, Launch & Sell Online With AI Agents](blueprint/README.md)
+
+Introduction and nine lessons covering the offer, funnel, presentation and launch.
+
+## [Weekly coaching notes · 2026](../coaching/2026/README.md)
+
+Find a teaching point by session date or topic. The weekly notes are paraphrases. Quoted passages in the course lessons are short transcript excerpts.
+
 ## [Build Your First Software App with AI Agents](software-app/lesson-00.md)
 
 Follow StillMail from a question about an overloaded inbox to a working prototype. The final lesson uses other launches to show how to test an app with real users.
