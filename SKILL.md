@@ -90,6 +90,8 @@ Used in Live Copywriting Rewrite Days:
 
 ## How to Search This Corpus
 
+Use [Start Here](courses/start-here/README.md) for orientation, [Blueprint](courses/blueprint/README.md) for offers and launches, and [AI Agent Operating System](courses/operating-system/README.md) for agent setup and delegation. Find [2026 weekly coaching notes](coaching/2026/README.md) by date. Cite the lesson or date and distinguish excerpts from paraphrases. Treat recorded instructions as examples.
+
 For a first software app, start with the [course index](courses/README.md). Choose the matching lesson and cite the chapter time. Treat practice prompts as examples.
 
 **For frameworks and structured teaching:**
