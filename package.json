@@ -1,19 +1,50 @@
 {
   "name": "@jeremiahkrakowski/brain",
-  "version": "1.0.0",
-  "description": "Jeremiah Krakowski's complete training corpus — 7,800+ transcripts from WCA calls, VIP sessions, Thinkific courses, webinars, and YouTube. For use as an AI agent skill/knowledge base.",
+  "version": "2.0.0",
+  "description": "Jeremiah Krakowski's business decision and writing skill with offline search across lessons, coaching notes, frameworks and transcripts.",
   "main": "install.js",
   "bin": {
     "jk-brain": "install.js"
   },
   "scripts": {
-    "postinstall": "node install.js"
+    "test": "node --test test/skill.test.js",
+    "manifest": "node scripts/manifest.js --write"
   },
-  "keywords": ["ai", "coaching", "copywriting", "skill", "knowledge-base", "jeremiah-krakowski"],
+  "keywords": [
+    "ai",
+    "coaching",
+    "copywriting",
+    "skill",
+    "knowledge-base",
+    "jeremiah-krakowski"
+  ],
   "author": "Jeremiah Krakowski",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jeremykraklist/jeremiah-brain-pack.git"
-  }
+    "url": "https://github.com/wcabrainpack/brain.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "ai-copywriting",
+    "chatgpt-gpt-pack",
+    "coaching",
+    "courses",
+    "email-copywriting",
+    "frameworks",
+    "live-challenges",
+    "references",
+    "sales-copywriting",
+    "scripts",
+    "sell-more-programs",
+    "swarm-v3",
+    "thinkific-courses",
+    "wca-training",
+    "webinars",
+    "youtube-transcripts",
+    "*.md",
+    "install.js"
+  ]
 }

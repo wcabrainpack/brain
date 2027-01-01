@@ -1,56 +1,22 @@
-# Jeremiah Krakowski Brain Pack — Content Map
-*Built by swarm review: Jill + dev-alpha + dev-3 | 2026-04-01*
+# Jeremiah Krakowski Brain Pack · Content map
 
----
+Start with [the skill](SKILL.md) for instructions. Use the [decision guide](references/decisions.md) to choose a source by business problem and the [course index](courses/README.md) to follow a sequence. The [weekly notes](coaching/2026/README.md) identify calls by date. Search [original materials](references/decisions.md#search-the-library) for specific evidence.
 
-## What This Corpus Is
+This map includes historical descriptions of offers, technology and marketing tactics. Check their date and audience. The library mixes recordings transcribed as text, course excerpts, outlines and editorial notes. Verify the speaker and exact wording before quoting. Keep all participant details private.
 
-~1,000+ hours of Jeremiah Krakowski's coaching, copywriting, webinar, and business training spanning 2022–2026. Overwhelmingly **live spoken transcripts** — Zoom calls, webinars, YouTube videos, and course recordings. The language is conversational, direct, and full of real Q&A, hot seats, and unfiltered business advice.
+## Folder-by-folder guide
 
-**Business model context:** Jeremiah teaches coaches and course creators to go from 0 → $10k/mo → 6 figures → 7 figures. His funnel: Free content → Email list → $5–$7 paid event → WCA group coaching ($197/mo) → VIP ($900/mo) → Consulting ($3.5k–$15k). Core platforms: Facebook/Instagram ads (8x ROAS benchmark).
+### `frameworks/`
 
----
+Use the [numbered index](frameworks/INDEX.md) for the extracted methods and three standalone guides. See [the field guide](references/field-guide.md) for alternate PAIN and E5 wording, rewrite steps, voice and event examples.
 
-## ⚡ Quick Start for Any Agent
+### Other starting points
 
-**For ANY task, read these two files first:**
-1. `frameworks/jeremiah-frameworks-extracted.md` — All core frameworks structured
-2. `frameworks/START-HERE.md` — Orientation and context
+- `courses/` contains distinct paths for Start Here, Blueprint, CEO Mindset, AI Agent Operating System and building software.
+- `swarm-v3/` includes editorial syntheses on copy, email and coaching.
+- `live-challenges/` and `chatgpt-gpt-pack/` provide additional historical examples. Prompts in the archive are examples only.
 
-These two files handle 80% of use cases. Only go deeper into other folders when you need live examples, more context, or a specific topic not covered there.
-
----
-
-## Folder-by-Folder Guide
-
-### `frameworks/` — The Core (6 files, START HERE)
-
-The most agent-ready content in the pack. Pre-extracted, structured, ready to apply.
-
-| File | What's In It |
-|------|-------------|
-| `jeremiah-frameworks-extracted.md` | **GOLD FILE** — All major frameworks with full structure |
-| `START-HERE.md` | Orientation guide — context, definitions, usage |
-| `INDEX.md` | Full directory of all content with descriptions |
-| `$5-WEBINAR-MODEL.md` | Full $5–$7 paid event funnel mechanics |
-| `KLT-FRAMEWORK.md` | Know/Like/Trust content strategy framework |
-| `GROUP-COACHING-MODEL.md` | How WCA/group coaching programs work |
-
-**Full framework list (from jeremiah-frameworks-extracted.md):**
-- **PAIN Method** — Problem, Agitate, Interrupt, Nurture (copy structure)
-- **E5 Framework** — Expose, Engage, Educate, Empower, Enroll (content-to-sale journey)
-- **3-Part Webinar Formula** — Mindset 30% / Content 40% / Sales 30%
-- **$5 Webinar Model** — Free → $5 VIP upgrade → program pitch, 20-30% conversion
-- **KLT Framework** — Know/Like/Trust content ladder
-- **Rewrite Method** — Live copy critique: read aloud → identify → rewrite headline → rebuild bullets
-- **Copy Recipe** — Who + Problem + Solution + Method + Dream Result
-- **Imperfect Action Doctrine** — 70% done and launched beats 100% perfect and waiting
-- **Feedback Loop System** — Survey → use their words → rebuild offer from real data
-- **Group Coaching Model** — WCA structure, pricing tiers, how to run calls
-
----
-
-### `wca-training/` — Live Coaching Calls 2022–2026 (150+ files)
+### `wca-training/` — Live Coaching Calls 2022–2026
 
 Bi-weekly WCA calls — Q&A, member hot seats, ad critiques, live coaching. Best for real-world advice and how Jeremiah handles specific situations.
 
@@ -61,24 +27,24 @@ Bi-weekly WCA calls — Q&A, member hot seats, ad critiques, live coaching. Best
 - 2025–2026: AI agents, Instagram ads, deep mindset work
 
 **Best files by topic:**
-- Sales messaging → `2022-sep-september-12th---live-training-sales-messaging-offer-building-process.md`
-- Facebook ads → `2023-apr-april-10th---live-training-facebook-ads.md`
-- AI copywriting → `2023-august-14th---live-training.md`
-- AI content systems → `2025-august-11th---special-training.md`
-- OpenClaw/agents → `2026-01-26_WCA Live Training - 1-26-2026.txt`
+- Sales messaging → `wca-training/2022-sep-september-12th---live-training-sales-messaging-offer-building-process.md`
+- Facebook ads → `wca-training/2023-apr-april-10th---live-training-facebook-ads.md`
+- AI copywriting → `wca-training/2023-august-14th---live-training.md`
+- AI content systems → `wca-training/2025-august-11th---special-training.md`
+- OpenClaw/agents → `ai-copywriting/2026-01-26_WCA Live Training - 1-26-2026.txt`
 
 ---
 
-### `sell-more-programs/` — Offer Creation & Sales Psychology (120+ files)
+### `sell-more-programs/` — Offer Creation & Sales Psychology
 
 The largest and richest folder. Covers the full sales journey: mindset → offer → copy → live events. The foundational 2022 3-day intensive alone is worth reading in full.
 
 **Key series:**
-- `2022-02-24_DAY 1-3_ Sell More Paid Programs in 2022` — 3-day intensive: mindset, imperfect action, organic content, email, sales psychology
-- `*Offer Launchpad*` (multiple years) — 2-day intensives on building/launching with AI
-- `*LIVE Copywriting Re-Write Day*` (monthly 2022–2025) — Before/after copy critiques on real member copy
-- `*VIP OFFER - 5 DAY INTENSIVE*` (monthly 2023–2024) — Live working sessions
-- `2025-06-12_Coaching Program Launch Blueprint` — Current model
+- `ai-copywriting/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt` — 3-day intensive: mindset, imperfect action, organic content, email, sales psychology
+- `sell-more-programs/2022-10-28_Offer Launchpad 2-Day Expereince.txt` (multiple years) — 2-day intensives on building/launching with AI
+- `sales-copywriting/2022-11-10_LIVE Copywriting Re-Write Day.txt` — Before/after copy critiques on real member copy
+- `sell-more-programs/2023-05-08_VIP OFFER - 5 DAY INTENSIVE .txt` (monthly 2023–2024) — Live working sessions
+- `coaching/2025-06-12_Coaching Program Launch Blueprint.txt` — 2025 example
 
 ---
 
@@ -87,9 +53,9 @@ The largest and richest folder. Covers the full sales journey: mindset → offer
 Structured training on writing copy — both AI-assisted and manual.
 
 **Best files:**
-- `2024-12-01_Sales Letter & Landing Page Copywriting Made Easy with A.I - Lesson 1` — 5-step sales letter framework, headlines, pain-point copy
-- `2023-08-10_Sales Copy Mastery With Chat GPT - 3` — ChatGPT prompts for copy, benefit stacks
-- `2022-11-10_LIVE Copywriting Re-Write Day` — Before/after rewrites of real member copy
+- `coaching/2024-12-01_Sales Letter & Landing Page Copywriting Made Easy with A.I - Lesson 1.txt` — 5-step sales letter framework, headlines, pain-point copy
+- `coaching/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt` — ChatGPT prompts for copy, benefit stacks
+- `sales-copywriting/2022-11-10_LIVE Copywriting Re-Write Day.txt` — Before/after rewrites of real member copy
 
 **Core sales letter structure:**
 1. Headline: Specific outcome promise
@@ -103,7 +69,7 @@ Structured training on writing copy — both AI-assisted and manual.
 
 ---
 
-### `ai-copywriting/` — CGA Live Sessions + AI Copy Training (100+ files)
+### `ai-copywriting/` — CGA Live Sessions + AI Copy Training
 
 Despite the name, mostly **Client Growth Accelerator (CGA) live sessions** — predecessor to WCA. Very similar format to wca-training. Also contains structured mini-courses.
 
@@ -122,9 +88,9 @@ Despite the name, mostly **Client Growth Accelerator (CGA) live sessions** — p
 Jeremiah's core email marketing training.
 
 **Best files:**
-- `writing-7-figure-emails.md` — Signature framework: subject line formulas, story-based emails, broadcast vs sequence, daily email doctrine
-- `2024-11-03_Email Writing - Lesson 1` — Value emails vs promo emails, the daily email model
-- `2022-12-02_Email Marketing Lesson 1` — List building, platform choice, first sequence
+- `email-copywriting/writing-7-figure-emails.md` — Signature framework: subject line formulas, story-based emails, broadcast vs sequence, daily email doctrine
+- `ai-copywriting/2024-11-03_Email Writing - Lesson 1.txt` — Value emails vs promo emails, the daily email model
+- `ai-copywriting/2022-12-02_Email Marketing Lesson 1.txt` — List building, platform choice, first sequence
 
 **Core email principles:**
 - Daily emails (1–2/day) — "If you're afraid to annoy people, you're coddling a list that won't buy"
@@ -134,24 +100,24 @@ Jeremiah's core email marketing training.
 
 ---
 
-### `webinars/` — Webinar System (29 files, 2021–2025)
+### `webinars/` — Webinar System
 
 Both structured courses on running webinars AND live event recordings.
 
 **Best files:**
-- `2025-01-04_7 Figure Webinars - Lesson 1` through Lesson 5 — Full course: VSL vs micro vs full webinar vs live event, structure, conversion rates
-- `2023-09-23_September 23- Get More Mentorship Clients Using Live Webinars + A.I` — 90-min live example with 3-part formula visible
+- `webinars/2025-01-04_7 Figure Webinars - Lesson 1.txt` through Lesson 5 — Full course: VSL vs micro vs full webinar vs live event, structure, conversion rates
+- `webinars/2023-09-23_September 23- Get More Mentorship Clients Using Live Webinars + A.I..txt` — 90-min live example with 3-part formula visible
 
-**Conversion benchmarks:**
-- Free webinar → paid client: <3–5%
-- $5–$7 paid event → paid client: 20–30%
+**Historical examples.** The original map listed the following figures without comparable cohort data. Use observed results from your own audience for planning.
+- The free event example reported fewer than 3–5% becoming clients.
+- The $5–$7 event example reported 20–30%. Differences in buyer selection and measurement can explain part of the gap.
 - VSL: 10–20 min, direct offer
 - Full webinar: 60–180 min, full pitch
 - Live event: 3–5 days, highest conversion
 
 ---
 
-### `youtube-transcripts/` — YouTube Videos (15 files, 2025)
+### `youtube-transcripts/` — YouTube Videos
 
 Short-form focused videos (10–25 min each). **Best voice calibration content in the pack.** Cleanest examples of Jeremiah's natural tone with minimal interruption.
 
@@ -169,61 +135,19 @@ Short-form focused videos (10–25 min each). **Best voice calibration content i
 
 ---
 
-### `coaching/` — Coaching Business Training (30+ files)
+### `coaching/` — Coaching Business Training
 
 Structured courses + 5-day intensives on building a coaching business.
 
 **Best files:**
-- `2022-03-02_Coaching - Lesson 1` through `Lesson 9` — Full course: what coaching is vs consulting, call structure, client results
-- `2022-08-17_Day 1–5_ Build Your Own 6 Figure Coaching Business` — Offer structure, finding clients, scaling
+- `coaching/2022-03-02_Coaching - Lesson 1.txt` through Lesson 9 — Full course: what coaching is vs consulting, call structure, client results
+- `coaching/2022-08-17_Day 1_ Build Your Own 6 Figure Coaching Business.txt` — Offer structure, finding clients, scaling
 
 ---
 
-## Thinkific Courses Map (103 course directories)
+## Thinkific catalog
 
-**Important caveat:** 2,620 of 2,773 lesson files are **stubs only** (just titles). Only 153 have extracted text. Focus on the richest folders and extracted courses.
-
-### Top folders by lesson count
-| Folder | Lessons | Notes |
-|--------|---------|-------|
-| `learning-library-of-classes` | 605 | Master library — mixed topics |
-| `private-vault-virtual-events` | 410 | Live event recordings |
-| `academy-weekly-training-archives` | 227 | WCA archive |
-| `website-building-made-easy` | 128 | Tech training |
-| `social-media-ads-that-work` | 89 | Best ads library |
-| `offer-launchpad-mastermind-recordings` | 72 | Offer creation |
-| `writing-7-figure-email-campaigns` | 4 | **Richest extracted text — most agent-useful** |
-
-### Course clusters by topic
-
-#### Paid Ads & Traffic
-`social-media-ads-that-work` (89) · `get-more-clients-with-paid-avertising` (14) · `grow-your-coaching-program-with-paid-ads` (13) · `facebook-and-instagram-ads-made-easy-for-total-beginners` · `6-figure-video-ad` · `ads-optimization-simplified` · `forbidden-advertising-navigating-ad-restrictions` · `instagram-ads-made-easy` · `tik-tok-ads-made-easy`
-
-#### Email Marketing
-`writing-7-figure-email-campaigns` (richest text) · `growing-your-email-list-the-fun-way` (9) · `growing-your-email-list-step-by-step` (8) · `automated-marketing-secrets` · `friendly-followup` · `mailchimp-made-easy` · `mailerLite-made-easy`
-
-#### Funnels & Landing Pages
-`build-your-6-figure-client-getting-marketing-funnel` (9) · `8-figure-funnel-frameworks-you-can-copy` · `7-figure-squarespace-funnel-building` · `evergreen-marketing-funnel-secrets` · `funnel-building-in-gohighlevel-made-easy` · `funnel-building-on-systeme-io-made-easy`
-
-#### Copywriting & Sales Messaging
-`sales-letter-and-landing-page-copywriting-made-easy-with-ai` · `story-selling-mastery` · `writing-a-great-about-me-page` · `social-media-copywriting-made-easy`
-
-#### Offer & Course Creation
-`offer-launchpad-mastermind-recordings` (72) · `create-launch-your-6-figure-group-coaching-community` · `how-to-plan-out-your-coaching-course-or-program` · `6-figure-online-course-launch` · `beginner-courses` (64) · `intermediate-courses` (41)
-
-#### AI & Content Creation
-`ai-clone` · `ai-content-class` · `ai-for-coaches` · `ai-powered-coaching-business` · `ai-prompts-for-coaches` · `march11-13-AI-Offer-Launchpad`
-
-#### Mindset & Leadership
-`mindset` · `power-of-other-peoples-stages` · `running-impactful-mastermind-groups` · `outsourcing-and-team-building`
-
-#### Webinars & Events
-`7-figure-webinars` · `private-vault-virtual-events` (410) · `webinar-profits-and-beyond`
-
-#### Business Foundations
-`academy-weekly-training-archives` (227) · `beginner-courses` · `intermediate-courses` · `learning-library-of-classes` (605)
-
----
+Use the [catalog](thinkific-courses/INDEX.md) for discovery. Nested lesson files are title records. For substantive teaching, open the [course library](courses/README.md) or search the transcripts. The catalog also includes summaries of [email](thinkific-courses/writing-7-figure-emails.md), [follow-up](thinkific-courses/friendly-followup.md), [MailerLite](thinkific-courses/mailerlite-made-easy.md), [sales copy](thinkific-courses/sales-copy-mastery.md) and [sales letters](thinkific-courses/sales-letter-copywriting.md).
 
 ## Topic → Folder Routing (Quick Reference)
 
@@ -236,20 +160,20 @@ Structured courses + 5-day intensives on building a coaching business.
 | Sales letter / landing page copy | `sales-copywriting/` |
 | Email marketing | `email-copywriting/writing-7-figure-emails.md` |
 | Webinar structure | `webinars/2025-01-04_7 Figure Webinars - Lesson 1.txt` |
-| Offer creation | `sell-more-programs/2022-02-24_DAY 1_*` |
-| Facebook/Instagram ads | `thinkific-courses/social-media-ads-that-work/` |
-| Live copy reviews (before/after) | `sell-more-programs/*LIVE Copywriting Re-Write Day*` |
-| Jeremiah's voice / tone calibration | `youtube-transcripts/` (all 15 files) |
-| AI + ChatGPT for business | `ai-copywriting/2025-09-01_Lesson 1 - AI Content*` |
+| Offer creation | [Blueprint 1](courses/blueprint/lesson-01.md) |
+| Facebook/Instagram ads | [Ads and lead generation](youtube-transcripts/2025-11-08-why-your-ads-arent-working-and-how-to-fix-it.md) |
+| Live copy reviews (before/after) | [Live rewrite](sales-copywriting/2022-11-10_LIVE%20Copywriting%20Re-Write%20Day.txt) |
+| Jeremiah's voice / tone calibration | `youtube-transcripts/` and `youtube-transcripts/raw/` |
+| AI + ChatGPT for business | `ai-copywriting/2025-09-01_Lesson 1 - AI Content Creation Made Easy.txt` |
 | Sales calls / overcoming objections | `wca-training/` (search by date or keyword) |
 | Mindset coaching | `coaching/2022-03-02_Coaching - Lesson 1.txt` |
 | Group coaching model | `frameworks/GROUP-COACHING-MODEL.md` |
-| Email list building | `thinkific-courses/growing-your-email-list-the-fun-way/` |
-| Funnel building | `thinkific-courses/build-your-6-figure-client-getting-marketing-funnel/` |
+| Email list building | [List building](ai-copywriting/2023-03-28_Growing%20Your%20Email%20List%20Step-By-Step.txt) |
+| Funnel building | [Blueprint 5](courses/blueprint/lesson-05.md) |
 
 ---
 
-## Jeremiah's Voice — Direct Quotes
+## Jeremiah's Voice — Historical examples to verify before quoting
 
 > *"All the broke coaches think they know what everybody wants... you want to get and gather a crowd first, and listen to what they want."*
 
@@ -279,10 +203,9 @@ Structured courses + 5-day intensives on building a coaching business.
 
 These findings update and expand the original map:
 
-### 🔄 Current Model Change (Important)
-**Free-first funnels are now deprecated for cold traffic.** Since ~2024, Jeremiah's front door is a **$4.95–$10 paid micro-offer** (short class, challenge, or event) instead of a free lead magnet. Free content still runs on social, but paid ads go to paid micro-offers.
-- Before: Free lead magnet → email list → webinar → WCA
-- Now: $5–$10 paid class → list → backend ladder → WCA
+### Paid or free entry
+
+The [paid qualifier model](frameworks/jeremiah-frameworks-extracted.md) in sections 24–25 describes a low-cost first purchase. The [November 2025 discussion](youtube-transcripts/2025-11-08-why-your-ads-arent-working-and-how-to-fix-it.md) also explains why a free demonstration can work for a service. Check what the buyer receives and compare downstream economics.
 
 ### 🤖 AI Stack Exploded (2025–2026)
 Jeremiah now runs a 12+ tool AI production pipeline:
@@ -305,7 +228,7 @@ Jeremiah's deepest mindset tool — 6 steps: Trigger → Belief → Opposite Bel
 - **Polyvagal Business** — nervous system regulation (freeze → fight-flight → calm clarity) for high-stakes moments
 
 ### 📧 Email Platform Recommendation
-MailerLite ($50/mo) over Mailchimp ($600-800/mo) — same deliverability, 12x cheaper. Jeremiah now teaches MailerLite as the standard. Best files: `ai-copywriting/2024-09-23_Mailerlite - Lesson 1.txt`
+The historical comparison favored MailerLite for its lower cost at the time. Verify current pricing for the actual list size, deliverability needs, integrations and migration effort.
 
 ### 📞 Sales Call Framework (from deep read)
 Key principle: *"The job of a sales call is to help someone self-select, not to convince them."* Files: `wca-training/` keyword "sales call" + "enrollment"
@@ -320,7 +243,7 @@ First clients are intentionally "guinea pigs" — charge low to learn, raise pri
 1. **Mindset before strategy** — Self-belief, imposter syndrome, perfectionism are addressed before tactics in every training
 2. **Imperfect action doctrine** — Launch at 70%, don't wait for perfect
 3. **The feedback loop** — Survey audience → use their words → iterate from real data
-4. **Paid micro-offer as front door** — $5–$10 entry point, not free (current model)
+4. **Paid micro-offer** — Compare paid entry with a free service demonstration. Choose based on the result buyers can experience and your delivery costs.
 5. **Email list as the asset** — Not followers — the list is the business
 6. **Specificity sells** — "Gut health for women 40+" beats "health coaching"
 7. **Sales = trust + emotion + logic** — In that order
@@ -329,26 +252,3 @@ First clients are intentionally "guinea pigs" — charge low to learn, raise pri
 10. **Authenticity over polish** — Being yourself outperforms manufactured professionalism
 
 ---
-
-## Reorganization Proposal
-
-The current folder structure is functional but not optimized for agent retrieval. A proposed reorganization (no files deleted, just restructured):
-
-```
-brain-pack/
-├── 00-START-HERE/          ← frameworks/, INDEX.md, CONTENT-MAP.md
-├── 01-copywriting/         ← sales-copywriting/, ai-copywriting/, email-copywriting/
-├── 02-webinars-events/     ← webinars/, $5-webinar content
-├── 03-coaching-calls/      ← wca-training/, coaching/, sell-more-programs/
-├── 04-youtube/             ← youtube-transcripts/
-├── 05-courses/             ← thinkific-courses/ (unchanged)
-└── 06-frameworks/          ← frameworks/ (also mirrored in 00-START-HERE)
-```
-
-**Key insight:** The topic-folder separation (sales-copywriting vs ai-copywriting vs email-copywriting) is arbitrary — agents should search across all three when looking for copy guidance. A flat `copywriting/` folder or a unified index would work better.
-
-**Alternative:** Keep current structure, but add a `CONTENT-MAP.md` (this file) as the single navigation layer. Agents read the map, then go to the right folder. This is the lower-effort, lower-disruption approach.
-
----
-
-*Built 2026-04-01 | wcabrainpack/brain | Reviewed by: Jill, dev-alpha, dev-3*
