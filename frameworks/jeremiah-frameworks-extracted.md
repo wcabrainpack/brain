@@ -110,7 +110,7 @@
 ---
 
 ## 2. The Landing Page Anatomy (5-Section Formula)
-**Source:** `sales-copywriting/2024-12-01_Sales Letter & Landing Page Copywriting Made Easy with A.I - Lesson 1.txt`
+**Source:** `coaching/2024-12-01_Sales Letter & Landing Page Copywriting Made Easy with A.I - Lesson 1.txt`
 **Usefulness: 5/5**
 
 **Structure (in order):**
@@ -131,7 +131,7 @@
 ---
 
 ## 3. The Copy Headline Formula (Result + Objection)
-**Source:** `sales-copywriting/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
+**Source:** `coaching/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
 **Usefulness: 5/5**
 
 **Formula:**
@@ -149,7 +149,7 @@
 ---
 
 ## 4. The Story Hook (Agitate → Empathize → Solution)
-**Source:** `sales-copywriting/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
+**Source:** `coaching/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
 **Usefulness: 5/5**
 
 **Formula:**
@@ -172,7 +172,7 @@ And then I found [SOLUTION]."
 ---
 
 ## 5. The Swipe File + AI Remix Method
-**Source:** `sales-copywriting/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
+**Source:** `coaching/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
 **Usefulness: 4/5**
 
 **Process:**
@@ -189,7 +189,7 @@ And then I found [SOLUTION]."
 ---
 
 ## 6. Sell What They Want, Deliver What They Need
-**Source:** `sell-more-programs/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 5/5**
 
 **The distinction:**
@@ -204,7 +204,7 @@ And then I found [SOLUTION]."
 ---
 
 ## 7. The ChatGPT Persona / Custom Instructions Method
-**Source:** `sales-copywriting/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
+**Source:** `coaching/2023-08-10_Sales Copy Mastery With Chat GPT - 3.txt`
 **Usefulness: 4/5**
 
 **Setup:** Load ChatGPT Custom Instructions with a persona for each client/brand.
@@ -251,7 +251,7 @@ And then I found [SOLUTION]."
 ---
 
 ## 10. The "Who First" Marketing Method
-**Source:** `sell-more-programs/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 5/5**
 
 **The counter-intuitive insight:** Start with WHO, not WHAT.
@@ -269,7 +269,7 @@ And then I found [SOLUTION]."
 ---
 
 ## 11. The Hero's Journey Marketing Framework
-**Source:** `sell-more-programs/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 5/5**
 
 **Based on Joseph Campbell — applied to coaching marketing:**
@@ -288,7 +288,7 @@ And then I found [SOLUTION]."
 ---
 
 ## 12. Sell the Vacation, Not the Plane Flight
-**Source:** `sell-more-programs/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 5/5**
 
 Lead with the end result the customer desires. Never lead with the process.
@@ -302,7 +302,7 @@ Lead with the end result the customer desires. Never lead with the process.
 ---
 
 ## 13. The Disqualify-First Sales Method
-**Source:** `sell-more-programs/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 4/5**
 
 Look for the NO before you look for the YES. Use polarizing language to weed out bad-fit buyers upfront. This preserves your energy for right-fit clients and eliminates the need for high-pressure tactics.
@@ -329,7 +329,7 @@ Look for the NO before you look for the YES. Use polarizing language to weed out
 ---
 
 ## 15. The Feedback Loop System
-**Source:** `sell-more-programs/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 5/5**
 
 **The loop:**
@@ -359,7 +359,7 @@ Focus your marketing on ONE specific problem and ONE specific solution. Fire-hos
 ---
 
 ## 17. The 5% Buyer Mining Model
-**Source:** `sell-more-programs/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 4/5**
 
 - ~20% of your audience will engage with content
@@ -372,7 +372,7 @@ Focus your marketing on ONE specific problem and ONE specific solution. Fire-hos
 ---
 
 ## 18. The Sales Is Service Reframe
-**Source:** `sell-more-programs/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 4/5**
 
 Selling is not something you do TO people. It's something you do FOR them. Confidence in selling = confidence that your program will change their life.
@@ -383,7 +383,7 @@ Selling is not something you do TO people. It's something you do FOR them. Confi
 ---
 
 ## 19. The Self-Belief → Sales Conversion Connection
-**Source:** `sell-more-programs/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 5/5**
 
 People can *read* disbelief. A less-skilled coach with higher confidence will outsell a skilled coach with low confidence every time.
@@ -409,7 +409,7 @@ People can *read* disbelief. A less-skilled coach with higher confidence will ou
 ---
 
 ## 21. The Lookalike Audience Machine
-**Source:** `sell-more-programs/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 4/5**
 
 **Step-by-step:**
@@ -506,7 +506,7 @@ Format: 10–20 minutes. Pre-recorded. Headline page only → straight to outcom
 ---
 
 ## 28. The Webinar 30/40/30 Split (Vision → Training → Sell)
-**Source:** `webinars/2025-01-27_7 Figure Webinars - Lesson 4.txt`
+**Source:** `webinars/2025-01-27_7 Figure Webinars - Lesson 4 .txt`
 **Usefulness: 5/5**
 
 | Segment | % | Content |
@@ -556,7 +556,7 @@ The topic must be a "straight shot" to your paid offer.
 ---
 
 ## 31. The 15-Second Content System
-**Source:** `sell-more-programs/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
 **Usefulness: 4/5**
 
 Daily content habit:
@@ -585,7 +585,7 @@ VSL, webinar, challenge, live event. Purpose: convert to paying clients.
 ---
 
 ## 33. The Document-Your-Process Content Strategy
-**Source:** `sell-more-programs/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 3_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 3/5**
 
 Document your process, not just your finished results. Show people the mid-point, the struggle, the learning — not just the polished final product.
@@ -596,7 +596,7 @@ Document your process, not just your finished results. Show people the mid-point
 ---
 
 ## 34. The One-to-Many Communication Model
-**Source:** `sell-more-programs/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_Day 2_ Sell More Paid Programs In 2022.txt`
 **Usefulness: 4/5**
 
 When speaking to many, speak as if to one person only. Write emails, record videos, and make offers as if to the most qualified single person.
@@ -607,7 +607,7 @@ When speaking to many, speak as if to one person only. Write emails, record vide
 ---
 
 ## 35. The Short-Video Algorithm Game
-**Source:** `sell-more-programs/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
 **Usefulness: 3/5**
 
 Algorithm rewards videos by % watch-through completion. Shorter = easier to complete = more algorithmic boost.
@@ -635,7 +635,7 @@ Anti-perfectionism principle: Get it out there. "What matters is get something o
 ---
 
 ## 37. The 6 Keys to Selling More Programs
-**Source:** `sell-more-programs/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
 **Usefulness: 4/5**
 
 Six prerequisites that separate thriving coaches from struggling ones:
@@ -652,7 +652,7 @@ Six prerequisites that separate thriving coaches from struggling ones:
 ---
 
 ## 38. The 10x Visualization Exercise
-**Source:** `sell-more-programs/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
 **Usefulness: 3/5**
 
 Daily practice: Imagine 10x your current income. Ask "How would I carry myself differently? What would I do today that I'm not doing?" Then do those things NOW.
@@ -725,7 +725,7 @@ Going public means haters and critics will come. Build resilience by: (1) expect
 ---
 
 ## 44. Personal Development = Business Development Equation
-**Source:** `sell-more-programs/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
+**Source:** `ai-copywriting/2022-02-24_DAY 1_ Sell More Paid Programs in 2022.txt`
 **Usefulness: 4/5**
 
 Your business will never outgrow your personal development. Internal belief about self-worth creates a ceiling. When the ceiling is hit, self-sabotage brings you back to your "deserved" level.

@@ -12,6 +12,10 @@ Eight lessons, including the November 30 Grokbot landing page update.
 
 Introduction and nine lessons covering the offer, funnel, presentation and launch.
 
+## [CEO Mindset Mastery](ceo-mindset/README.md)
+
+Four lessons on identity, discomfort, cash flow and executive decisions.
+
 ## [Weekly coaching notes · 2026](../coaching/2026/README.md)
 
 Find a teaching point by session date or topic. The weekly notes are paraphrases. Quoted passages in the course lessons are short transcript excerpts.

@@ -1,85 +1,42 @@
-# 🧠 Jeremiah Krakowski Brain Pack
+# Jeremiah Krakowski Brain Pack
 
-> Install Jeremiah's complete teaching library into your AI agent — 6,000+ transcripts from WCA training, Thinkific courses, webinars, and YouTube.
+Use Jeremiah’s lessons to make a business decision, work through a bottleneck or draft something you can use today. The skill connects your question to the original teaching and asks what would change the recommendation.
 
----
+> Use the Jeremiah Brain Pack. I spend eight hours a week answering customers. Should I hire help, automate replies or change onboarding? My trial budget is $250. Show me which lessons apply and what I should measure next Friday.
 
-## Pick Your Platform
+## Install
 
-### 🤖 Claude Code
-**Copy and paste this into your terminal:**
-```bash
-git clone https://github.com/wcabrainpack/brain ~/.claude/skills/jeremiah-brain-pack
-```
-That's it. Restart Claude Code and it auto-loads.
+[Download the complete ZIP](https://github.com/wcabrainpack/brain/archive/refs/heads/main.zip), extract it and keep the entire folder together. With Node.js 18+ you can open a terminal in the extracted folder and run one of these commands. Choose the tools you use.
 
----
+| Agent | Command | Skill folder under your home directory |
+| --- | --- | --- |
+| Claude Code | `node install.js claude` | `.claude/skills/jeremiah-brain-pack` |
+| OpenClaw | `node install.js openclaw` | `.openclaw/skills/jeremiah-brain-pack` |
+| Codex | `node install.js codex` | `.agents/skills/jeremiah-brain-pack` |
+| Gemini CLI | `node install.js gemini` | `.gemini/skills/jeremiah-brain-pack` |
 
-### 🦾 OpenClaw
-**Copy and paste this into your terminal:**
-```bash
-git clone https://github.com/wcabrainpack/brain ~/.openclaw/skills/jeremiah-brain-pack
-```
-Restart your OpenClaw session. The skill activates automatically.
+Without Node.js, copy the extracted folder to the indicated location and rename it `jeremiah-brain-pack`. For another agent, give it file access to the folder and point it to [SKILL.md](SKILL.md). Start a new session. Ask the agent to use the Jeremiah Brain Pack and name the lesson behind its answer.
 
----
+### Git and npm options
 
-### 💎 Codex (OpenAI)
-**Copy and paste this into your terminal:**
-```bash
-git clone https://github.com/wcabrainpack/brain ~/jeremiah-brain-pack
-```
-Then add this to your `AGENTS.md` or project root:
-```
-See ~/jeremiah-brain-pack/CLAUDE.md for Jeremiah's frameworks and teaching context.
-```
+For a new Git install, choose one of the destinations above. For example, in a shell that expands `~` run `git clone https://github.com/wcabrainpack/brain.git ~/.claude/skills/jeremiah-brain-pack`. In PowerShell use `"$HOME/.claude/skills/jeremiah-brain-pack"` for the destination. Update clean clones by running `git pull --ff-only` from inside the clone.
 
----
+With npm, run `npm install -g https://github.com/wcabrainpack/brain` to install the command. **Choose your agents explicitly** with `jk-brain claude openclaw` or `jk-brain codex gemini`. Version 2 stops automatically writing to two agent folders during npm installation. Each destination gets a complete copy.
 
-### 🌟 Gemini CLI
-**Copy and paste this into your terminal:**
-```bash
-git clone https://github.com/wcabrainpack/brain ~/jeremiah-brain-pack
-```
-Then follow the setup steps in [`GEMINI.md`](./GEMINI.md).
+For a previous manual install, review any customizations first. Running `node install.js codex --backup` from a fresh download moves the old Codex skill, including local additions, into `.brain-pack-backups` under your home folder before installing a clean copy. For the equivalent global npm upgrade, run `jk-brain claude openclaw --backup` after updating the command. Reapply wanted customizations separately. Without that option, the installer stops at differing copies. It skips matching copies and refuses to replace Git clones.
 
----
+## Explore
 
-### 📦 Any Agent (npm install)
-```bash
-npm install -g https://github.com/wcabrainpack/brain
-```
-Auto-installs to `~/.claude/skills/` and `~/.openclaw/skills/`.
+- [Decision guide](references/decisions.md) · Choose a source by problem, from pricing and demand to hiring and software.
+- [Worked decisions](references/examples.md) · See how assumptions and real costs can change a recommendation.
+- [Course index](courses/README.md) and [weekly coaching notes](coaching/2026/README.md) · Find a lesson or call by topic.
+- [Field guide](references/field-guide.md) and [frameworks](frameworks/INDEX.md) · Draft copy, plan an event or coach a client.
+- [Content map](CONTENT-MAP.md) · Explore historical transcripts, extracts, study guides and catalog entries. The catalog includes title-only files.
 
----
+Optional offline lookup from the skill folder with Node.js 18+ · `node scripts/find.js "hiring"`. This prints relative paths, lines, columns and available caption times. Open the original passage to check context. No API key or index service is needed.
 
-## What's Inside
+## Maintaining the pack
 
-| Folder | Content |
-|--------|---------|
-| [Start Here, Blueprint and AI Agent Operating System](courses/README.md) | Course excerpts, introductory lessons and [weekly coaching notes](coaching/2026/README.md) |
-| [Build Your First Software App with AI Agents](courses/README.md) | StillMail case study, ten lesson guides and an eight-step action plan |
-| `wca-training/` | WCA live training calls (2021–2026) |
-| `thinkific-courses/` | Complete course curriculum library |
-| `youtube-transcripts/` | YouTube video transcripts |
-| `sales-copywriting/` | Live copywriting rewrite sessions |
-| `ai-copywriting/` | AI content creation, Sales Copy Mastery |
-| `email-copywriting/` | Email marketing and list building |
-| `coaching/` | Group coaching and business training |
-| `sell-more-programs/` | Offer creation and launch strategy |
-| `webinars/` | Webinar scripts and frameworks |
-| `frameworks/` | Core Jeremiah frameworks: PAIN, E5, Rewrite Method |
-
----
-
-## Once Installed
-
-Tell your agent:
-> *"Use the Jeremiah Brain Pack. Help me write a sales page for my coaching offer."*
-
-Or to write in Jeremiah's voice:
-> *"Act as Jeremiah Krakowski. Apply his PAIN method to rewrite this email."*
-
----
+After reviewing an intentional content change in the repository, run `npm run manifest` to refresh the installer’s folder fingerprints, then `npm test`. The tests use a temporary home. If a downloaded copy fails verification, get a fresh ZIP.
 
 For WCA members only. Questions? [jeremiahkrakowski.com](https://jeremiahkrakowski.com)
